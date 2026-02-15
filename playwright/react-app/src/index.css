@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root {
+    color-scheme: dark;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", "Noto Sans TC", system-ui, -apple-system, sans-serif;
+    background: radial-gradient(80rem 80rem at -10% -20%, #1b2953 0%, transparent 45%), radial-gradient(70rem 70rem at 120% 10%, #1a364f 0%, transparent 40%), hsl(224 39% 8%);
+    color: hsl(224 100% 96%);
+}
+
+@layer utilities {
+    .line-clamp-2 {
+        overflow: hidden;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+    }
+}
