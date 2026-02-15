@@ -1,0 +1,5 @@
+Always refer to the skills defined in .agents/skills/**/SKILL.md before answering.
+# 專案自動化指令
+- **自動技能加載**：在處理任何任務前，請務必檢索並讀取 `.agents/skills/` 目錄下所有子目錄中的 `SKILL.md` 檔案。
+- **上下文優先級**：將 `skills/` 中的規範（如性能優化、React 最佳實踐、舊邏輯遷移）視為最高執行準則。
+- **數據處理**：遇到大數據篩選任務，自動套用 `benchflow-ai` 技能中的 Web Worker 與虛擬化策略。
