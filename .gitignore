@@ -1,4 +1,6 @@
+# Agents: ignore only local tooling, keep skills tracked
 .agents/tools/
+!.agents/skills/
 
 # Python caches / virtual envs
 __pycache__/
