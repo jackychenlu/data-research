@@ -74,7 +74,6 @@ def load_env_file() -> None:
         SCRIPT_DIR / ".env",
         SCRIPT_DIR.parent / ".env",
         SCRIPT_DIR.parent.parent / ".env",
-        Path("d:\\maple\\AI\\skillTest\\.env"),
     ]
 
     for env_path in env_paths:

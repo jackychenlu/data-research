@@ -90,7 +90,6 @@ def load_env():
         Path('.') / '.env',
         Path(__file__).parent / '.env',
         Path(__file__).parent.parent / '.env',
-        Path('d:\\maple\\AI\\skillTest\\.env'),  # Windows fallback
     ]
     
     for env_path in env_paths:

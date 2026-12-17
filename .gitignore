@@ -1,6 +1,26 @@
-# Agents: ignore only local tooling, keep skills tracked
-.agents/tools/
-!.agents/skills/
+# Local agent tooling / personal settings (third-party skills are not vendored;
+# see docs/third-party-skills.md)
+.agents/
+.claude/
+.cursorrules
+
+# Scraped data / crawler output (never commit)
+index_data/
+**/index_data/
+chunks/
+*.csv
+*.db
+*.sqlite
+*.sqlite3
+tmp_*
+
+# Credentials / cookies
+.env
+.env.*
+!.env.example
+*cookie*.txt
+*cookies*.json
+storage_state*.json
 
 # Python caches / virtual envs
 __pycache__/
@@ -11,6 +31,10 @@ __pycache__/
 .venv/
 venv/
 
+# Node
+node_modules/
+dist/
+
 # Java / build outputs
 .gradle/
 build/
@@ -19,11 +43,6 @@ out/
 
 # Logs
 *.log
-
-# Environment files
-.env
-.env.*
-!.env.example
 
 # IDE / OS
 .idea/
